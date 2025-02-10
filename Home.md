@@ -1,1 +1,1 @@
-Welcome to the raymeshnerf wiki!
+Welcome to the RayMesh-NeRF wiki!
