@@ -1,0 +1,9 @@
+## NeRF in practice
+
+* [Medium - NeRF Tutorial in 100 lines of PyTorch code](https://papers-100-lines.medium.com/neural-radiance-fields-nerf-tutorial-in-100-lines-of-pytorch-code-365ef2a1013)
+* [The Annotated NeRF – Training on Custom Dataset from Scratch in Pytorch](https://learnopencv.com/annotated-nerf-pytorch/)
+
+## Docs
+
+* [PyTorch](https://pytorch.org/docs/stable/index.html)
+* [PyTorch3D](https://pytorch3d.org/docs/why_pytorch3d)
