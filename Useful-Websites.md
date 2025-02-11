@@ -5,6 +5,11 @@
 * [nerf-pytorch.git](https://github.com/yenchenlin/nerf-pytorch)
 * [Rendering Volumes and Implicit Shapes in PyTorch3D](https://www.youtube.com/watch?v=g50RiDnfIfY)
 
+## Installing Pytorch3D
+
+* [Official instructions](https://github.com/facebookresearch/pytorch3d/blob/main/INSTALL.md)
+* [Installing PyTorch3d in Windows](https://medium.com/@gowthamunni2001/installing-pytorch3d-in-windows-b64c18e4d34c)
+
 ## Docs
 
 * [PyTorch](https://pytorch.org/docs/stable/index.html)
