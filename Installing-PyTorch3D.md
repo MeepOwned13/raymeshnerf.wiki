@@ -1,6 +1,6 @@
 [Official instructions](https://github.com/facebookresearch/pytorch3d/blob/main/INSTALL.md)
 
-This page presents the anecdotal install experience I had on Windows
+This page presents the anecdotal install experience I had on Windows in a `venv` environment
 
 ## Requirements
 
