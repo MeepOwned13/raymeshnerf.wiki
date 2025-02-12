@@ -9,7 +9,7 @@
 ## Installing Pytorch3D
 
 * [Official instructions](https://github.com/facebookresearch/pytorch3d/blob/main/INSTALL.md)
-* [Installing PyTorch3d in Windows](https://medium.com/@gowthamunni2001/installing-pytorch3d-in-windows-b64c18e4d34c)
+  * Make sure to search for the Windows parts, NVidia CUB should already be included if the CUDA toolkit was installed correctly
 
 ## Docs
 
