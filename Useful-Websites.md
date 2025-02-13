@@ -5,11 +5,7 @@
 * [nerf-pytorch.git](https://github.com/yenchenlin/nerf-pytorch)
 * [Rendering Volumes and Implicit Shapes in PyTorch3D](https://www.youtube.com/watch?v=g50RiDnfIfY)
 * [Tiny NeRF](https://colab.research.google.com/drive/1rO8xo0TemN67d4mTpakrKrLp03b9bgCX)
-
-## Installing Pytorch3D
-
-* [Official instructions](https://github.com/facebookresearch/pytorch3d/blob/main/INSTALL.md)
-  * Make sure to search for the Windows parts, NVidia CUB should already be included if the CUDA toolkit was installed correctly
+* [A pytorch-lightning reimplementation of NeRF](https://github.com/jaidevshriram/NeRF)
 
 ## Docs
 
