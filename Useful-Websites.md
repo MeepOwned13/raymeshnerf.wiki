@@ -1,6 +1,10 @@
-## NeRF in practice
+## Some NeRF papers
 
 * [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](https://arxiv.org/abs/2003.08934)
+* [Important Pixels Sampling for NeRF Training Based on Edge Values and Squared Errors Between the Ground Truth and the Estimated Colo](https://www.scitepress.org/Papers/2024/123462/123462.pdf)
+
+## NeRF in practice
+
 * [Medium - NeRF Tutorial in 100 lines of PyTorch code](https://papers-100-lines.medium.com/neural-radiance-fields-nerf-tutorial-in-100-lines-of-pytorch-code-365ef2a1013)
 * [The Annotated NeRF – Training on Custom Dataset from Scratch in Pytorch](https://learnopencv.com/annotated-nerf-pytorch/)
 * [nerf-pytorch.git](https://github.com/yenchenlin/nerf-pytorch)
