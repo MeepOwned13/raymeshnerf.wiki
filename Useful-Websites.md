@@ -16,3 +16,4 @@
 * [PyTorch](https://pytorch.org/docs/stable/index.html)
 * [PyTorch3D](https://pytorch3d.org/docs/why_pytorch3d) | Package unused for now
 * [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)
+* [Effective Training Techniques - PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/advanced/training_tricks.html)
