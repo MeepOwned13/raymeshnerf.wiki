@@ -15,6 +15,7 @@
 
 * [Original NeRF paper's data](https://drive.google.com/drive/folders/1cK3UDIJqKAAm7zyrxRYVFJ0BRMgrwhh4)
 * [Google Scanned Objects](https://app.gazebosim.org/GoogleResearch)
+* [OmniObject3d](https://omniobject3d.github.io/)
 
 ## Docs
 
