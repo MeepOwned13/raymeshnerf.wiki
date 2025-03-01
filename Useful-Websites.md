@@ -11,6 +11,11 @@
 * [Tiny NeRF](https://colab.research.google.com/drive/1rO8xo0TemN67d4mTpakrKrLp03b9bgCX)
 * [A pytorch-lightning reimplementation of NeRF](https://github.com/jaidevshriram/NeRF)
 
+## Data
+
+* [Original NeRF paper's data](https://drive.google.com/drive/folders/1cK3UDIJqKAAm7zyrxRYVFJ0BRMgrwhh4)
+* [Google Scanned Objects](https://app.gazebosim.org/GoogleResearch)
+
 ## Docs
 
 * [PyTorch](https://pytorch.org/docs/stable/index.html)
