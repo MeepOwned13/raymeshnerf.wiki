@@ -23,3 +23,6 @@
 * [PyTorch3D](https://pytorch3d.org/docs/why_pytorch3d) | Package unused for now
 * [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)
 * [Effective Training Techniques - PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/advanced/training_tricks.html)
+* [Blender Python API](https://docs.blender.org/api/current/index.html)
+  * [Building Blender on Windows](https://developer.blender.org/docs/handbook/building_blender/windows/)
+  * [Python Module Building](https://developer.blender.org/docs/handbook/building_blender/python_module/)
