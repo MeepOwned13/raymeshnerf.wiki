@@ -2,6 +2,8 @@
 
 * [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](https://arxiv.org/abs/2003.08934)
 * [Important Pixels Sampling for NeRF Training Based on Edge Values and Squared Errors Between the Ground Truth and the Estimated Colors](https://www.scitepress.org/Papers/2024/123462/123462.pdf)
+* [InstantNGP](https://dl.acm.org/doi/10.1145/3528223.3530127)
+* [LightningNeRF](https://arxiv.org/pdf/2403.05907v1)
 
 ## NeRF in practice
 
@@ -10,6 +12,8 @@
 * [nerf-pytorch.git](https://github.com/yenchenlin/nerf-pytorch)
 * [Tiny NeRF](https://colab.research.google.com/drive/1rO8xo0TemN67d4mTpakrKrLp03b9bgCX)
 * [A pytorch-lightning reimplementation of NeRF](https://github.com/jaidevshriram/NeRF)
+* [InstantNGP](https://github.com/NVlabs/instant-ngp)
+* [InstantNGP PyTorch implementation](https://papers-100-lines.medium.com/instant-3d-reconstruction-with-python-and-instant-ngp-68973cd6f706)
 
 ## Data
 
