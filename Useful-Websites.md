@@ -28,3 +28,4 @@
 * [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)
 * [Effective Training Techniques - PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/advanced/training_tricks.html)
 * [Mitsuba 3](https://mitsuba.readthedocs.io/en/stable/)
+* [NerfStudio](https://docs.nerf.studio/) | Unused package but docs contain useful info
