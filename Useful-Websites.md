@@ -13,7 +13,7 @@
 * [Tiny NeRF](https://colab.research.google.com/drive/1rO8xo0TemN67d4mTpakrKrLp03b9bgCX)
 * [A pytorch-lightning reimplementation of NeRF](https://github.com/jaidevshriram/NeRF)
 * [InstantNGP](https://github.com/NVlabs/instant-ngp)
-* [InstantNGP PyTorch implementation](https://papers-100-lines.medium.com/instant-3d-reconstruction-with-python-and-instant-ngp-68973cd6f706)
+* [Pure Torch NGP](https://github.com/cheind/pure-torch-ngp/blob/develop/torchngp/modules/nerf.py)
 
 ## Data
 
