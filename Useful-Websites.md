@@ -1,6 +1,6 @@
 ## Some NeRF papers
 
-* [[A curated list of awesome neural radiance fields papers](https://github.com/awesome-NeRF/awesome-NeRF)
+* [A curated list of awesome neural radiance fields papers](https://github.com/awesome-NeRF/awesome-NeRF)
 * [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](https://arxiv.org/abs/2003.08934)
 * [Important Pixels Sampling for NeRF Training Based on Edge Values and Squared Errors Between the Ground Truth and the Estimated Colors](https://www.scitepress.org/Papers/2024/123462/123462.pdf)
 * [InstantNGP](https://dl.acm.org/doi/10.1145/3528223.3530127)
