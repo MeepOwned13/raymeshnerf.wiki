@@ -27,4 +27,4 @@
 * [PyTorch3D](https://pytorch3d.org/docs/why_pytorch3d) | Package unused for now
 * [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)
 * [Effective Training Techniques - PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/advanced/training_tricks.html)
-* [Open3D](https://www.open3d.org/docs/release/introduction.html)
+* [Mitsuba 3](https://mitsuba.readthedocs.io/en/stable/)
